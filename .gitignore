@@ -1,0 +1,6 @@
+./1-s3-static-website-hosting/terraform.tfstate
+./1-s3-static-website-hosting/terraform.tfstate.backup
+
+# Local Terraform directories
+./1-s3-static-website-hosting/terraform/
+./1-s3-static-website-hosting/modules/
